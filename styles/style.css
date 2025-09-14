@@ -9,7 +9,7 @@ h2{
 
 .style {
     font-family: Calibri, serif;
-    background: url("img/spiderman-fon.jpg") no-repeat fixed;
+    background: url("../img/spiderman-fon.jpg") no-repeat fixed;
     background-size: cover;
     padding: 30px;
     color: white;
