@@ -1,0 +1,370 @@
+*{
+  margin: 0;
+    padding: 0;
+}
+
+h2{
+    width: 200px;
+}
+
+.style {
+    font-family: Calibri, serif;
+    background: url("https://w0.peakpx.com/wallpaper/225/640/HD-wallpaper-spiderman-avengers-avengers-endgame-blue-hero-marvel-movie-red-spider.jpg") no-repeat fixed;
+    background-size: cover;
+    padding: 30px;
+    color: white;
+}
+
+.style h2 {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000050;
+    padding: 15px;
+    color: #ffffff;
+    border-left: 5px solid #e23636;
+    text-shadow: 1px 1px 3px rgba(226, 54, 54, 0.5);
+}
+
+
+.style p {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000050;
+    padding: 15px;
+    color: #ffffff;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.skills-container {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000050;
+    padding: 20px;
+    color: white;
+    border-left: 5px solid #e23636;
+}
+
+.skills-container .list {
+    margin: 15px 0 0 0;
+    padding: 0;
+}
+
+.skills-container .no-bg {
+    background: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.transform {
+    text-align: center;
+    font-size: 48px;
+    color: #e23636;
+    text-shadow: 2px 3px 3px #b01c0c;
+    margin-bottom: 25px;
+}
+
+.bold {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #e23636;
+}
+
+.background {
+    width: 300px;
+    list-style-type: none;
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000050;
+    padding: 20px;
+    color: white;
+    border-left: 5px solid #e23636;
+}
+
+.background li::before {
+    content: '';
+    height: 10px;
+    width: 10px;
+    background: #e23636;
+    display: inline-block;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.background a {
+    text-decoration: none;
+    color: #e23636;
+    margin: 10px;
+    transition: all 0.3s;
+}
+
+.background a:hover {
+    text-decoration: overline underline;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 0 5px rgba(226, 54, 54, 0.7);
+}
+
+.border {
+    display: block;
+    margin: 30px auto;
+    width: 500px;
+    border-radius: 30px;
+    box-shadow: 0 0 15px #e23636;
+    border: 2px solid #e23636;
+}
+
+/* Новые стили для ссылок внутри текста */
+.style a {
+    color: #e23636;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.style a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(226, 54, 54, 0.7);
+}
+
+
+
+
+
+.venom-style {
+    font-family: Calibri, serif;
+    background: url("https://preview.redd.it/3enfj0g4h5751.jpg?width=1080&crop=smart&auto=webp&s=7e02efd8a4be40135cf3e291f91c2967769663d0") no-repeat fixed;
+    background-size: cover;
+    padding: 30px;
+    color: #c5c5c5;
+}
+
+.venom-bold {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #00c009;
+}
+
+.venom-header {
+    text-align: center;
+    color: #00cc00;
+    text-shadow: 0 0 10px rgba(0, 204, 0, 0.7);
+    margin-bottom: 25px;
+}
+
+.venom-content {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000070;
+    padding: 20px;
+    color: #c5c5c5;
+    border-left: 5px solid #00cc00;
+}
+
+.venom-list {
+    width: 300px;
+    list-style-type: none;
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000070;
+    padding: 20px;
+    color: white;
+}
+
+.venom-list li::before {
+    content: '';
+    height: 10px;
+    width: 10px;
+    background: #00cc00;
+    display: inline-block;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.venom-list a {
+    text-decoration: none;
+    color: #00cc00;
+    transition: all 0.3s;
+}
+
+.venom-list a:hover {
+    text-decoration: overline underline;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.venom-image {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 204, 0, 0.5);
+    border: 2px solid #00cc00;
+}
+
+.venom-subheader {
+    color: #00cc00;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+
+
+
+
+.kingpin-style {
+    font-family: Calibri, serif;
+    background: #1a1a2a;
+    padding: 30px;
+    color: #e5e5e5;
+}
+
+.kingpin-header {
+    text-align: center;
+    color: #9370db;
+    text-shadow: 0 0 10px rgba(147, 112, 219, 0.7);
+    margin-bottom: 25px;
+}
+
+.kingpin-bold{
+    font-weight: 700;
+    font-size: 2rem;
+    color: #9000bb;
+}
+
+.kingpin-content {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000080;
+    padding: 20px;
+    color: #e5e5e5;
+    border-left: 5px solid #9370db;
+}
+
+.kingpin-list {
+    width: 300px;
+    list-style-type: none;
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00000080;
+    padding: 20px;
+    color: white;
+}
+
+.kingpin-list li::before {
+    content: '';
+    height: 10px;
+    width: 10px;
+    background: #9370db;
+    display: inline-block;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.kingpin-list a {
+    text-decoration: none;
+    color: #9370db;
+    transition: all 0.3s;
+}
+
+.kingpin-list a:hover {
+    text-decoration: overline underline;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+
+.kingpin-image {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(147, 112, 219, 0.5);
+    border: 2px solid #9370db;
+}
+
+.kingpin-subheader {
+    color: #9370db;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+
+
+
+
+.goblin-style {
+    font-family: Calibri, serif;
+    background: url("https://wallpapers.com/images/hd/green-goblin-mask-xuo4p64fpmz0gmj1.jpg") no-repeat fixed;
+    padding: 30px;
+    color: #ddffdd;
+}
+
+.goblin-header {
+    text-align: center;
+    color: #ff5500;
+    text-shadow: 0 0 10px rgba(255, 85, 0, 0.7);
+    margin-bottom: 25px;
+}
+
+.green-goblin-bold{
+    font-weight: 700;
+    font-size: 2rem;
+    color: #ff4910;
+}
+
+.goblin-content {
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00330080;
+    padding: 20px;
+    color: #ddffdd;
+    border-left: 5px solid #ff5500;
+}
+
+.goblin-list {
+    width: 300px;
+    list-style-type: none;
+    margin: 0 0 30px 0;
+    border-radius: 20px;
+    background: #00330080;
+    padding: 20px;
+    color: white;
+}
+
+.goblin-list li::before {
+    content: '';
+    height: 10px;
+    width: 10px;
+    background: #ff5500;
+    display: inline-block;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.goblin-list a {
+    text-decoration: none;
+    color: #ff5500;
+    transition: all 0.3s;
+}
+
+.goblin-list a:hover {
+    text-decoration: overline underline;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.goblin-image {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 85, 0, 0.5);
+    border: 2px solid #ff5500;
+}
+
+.goblin-subheader {
+    color: #ff5500;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
